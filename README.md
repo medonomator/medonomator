@@ -13,7 +13,7 @@ Three years on AI infra. Twelve on backend. Cognitive memory, RAG, multi-stage e
 
 ## Production
 
-**[MindForge](https://mind-forge.ru)** — 64-lesson AI engineering curriculum with a Socratic tutor that grades exercises semantically and adapts coding tasks to the learner's GitHub history. End-to-end stack, mine.
+**[MindForge](https://mind-forge.org)** — 64-lesson AI engineering curriculum with a Socratic tutor that grades exercises semantically and adapts coding tasks to the learner's GitHub history. End-to-end stack, mine.
 
 Three more in production under NDA: cognitive notification engine, episodic memory layer, PR-aware AI tutor.
 
@@ -28,4 +28,4 @@ Build (4-12w, from $12K) · Audit (1-2w, from $4K) · Embed (from $5K/month). Fi
 Telegram: **[@medonomator](https://t.me/medonomator)**
 LinkedIn: **[/in/medonomator](https://www.linkedin.com/in/medonomator/)**
 
-GMT+4 · async-friendly with EU and US teams.
+GMT+4 · async-friendly.
