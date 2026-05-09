@@ -2,7 +2,7 @@
 
 AI engineer building LLM systems for products with paying users.
 
-Three years on AI infra. Twelve on backend. Cognitive memory, RAG, multi-stage evals, voice pipelines. TypeScript end to end.
+Three years on AI infra. Twelve on backend. Cognitive memory, RAG, multi-stage evals, voice pipelines. TypeScript across the stack, Python at the AI layer.
 
 ## Open source
 
@@ -19,7 +19,7 @@ Three more in production under NDA: cognitive notification engine, episodic memo
 
 ## Stack
 
-TypeScript · NestJS · OpenAI / Anthropic · Qdrant · pgvector · BullMQ · μWebSockets.js · Langfuse · PostgreSQL · Docker
+TypeScript · Python · NestJS · OpenAI / Anthropic · Qdrant · pgvector · BullMQ · μWebSockets.js · Langfuse · PostgreSQL · Docker
 
 ## Engage
 
