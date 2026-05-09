@@ -25,9 +25,7 @@ TypeScript · NestJS · OpenAI / Anthropic · Qdrant · pgvector · BullMQ · μ
 
 Build (4-12w, from $12K) · Audit (1-2w, from $4K) · Embed (from $5K/month). Fixed scope, fixed price.
 
-Site: **[medonomator.dev](https://medonomator.dev)**
-Email: **hello@medonomator.dev**
-LinkedIn: **[/in/medonomator](https://www.linkedin.com/in/medonomator/)**
 Telegram: **[@medonomator](https://t.me/medonomator)**
+LinkedIn: **[/in/medonomator](https://www.linkedin.com/in/medonomator/)**
 
 GMT+4 · async-friendly with EU and US teams.
